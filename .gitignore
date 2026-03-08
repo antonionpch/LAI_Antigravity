@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+env_lai/
+
+# Datos y Capturas 
+Saves/
+capturas/
